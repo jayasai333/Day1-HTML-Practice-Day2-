@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Management System</title>
+</head>
+
+<body bgcolor="#f4f4f4">
+
+    <!-- NAVBAR -->
+
+    <table width="100%" bgcolor="#2c3e50" cellpadding="15">
+        <tr>
+
+            <td>
+                <font color="white" size="6">
+                    <b>HR Management System</b>
+                </font>
+            </td>
+
+            <td align="right">
+
+                <a href="#dashboard">
+                    <font color="white" size="4">Dashboard</font>
+                </a>
+
+                &nbsp;&nbsp;&nbsp;
+
+                <a href="#employees">
+                    <font color="white" size="4">Employees</font>
+                </a>
+
+                &nbsp;&nbsp;&nbsp;
+
+                <a href="#enrollment">
+                    <font color="white" size="4">Enrollment</font>
+                </a>
+
+                &nbsp;&nbsp;&nbsp;
+
+                <a href="#hrdetails">
+                    <font color="white" size="4">HR Details</font>
+                </a>
+
+                &nbsp;&nbsp;&nbsp;
+
+                <a href="#footer">
+                    <font color="white" size="4">Logout</font>
+                </a>
+
+            </td>
+
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- DASHBOARD SECTION -->
+
+    <a name="dashboard"></a>
+
+    <table width="100%" cellpadding="15">
+
+        <tr>
+
+            <td width="25%"  align="center">
+
+                <font size="5">
+                    <b>150</b>
+                </font>
+
+                <br>
+
+                <font size="4">
+                    Total Employees
+                </font>
+
+            </td>
+
+            <td width="25%"  align="center">
+
+                <font size="5">
+                    <b>12</b>
+                </font>
+
+                <br>
+
+                <font size="4">
+                    New Joinees
+                </font>
+
+            </td>
+
+            <td width="25%"  align="center">
+
+                <font size="5">
+                    <b>8</b>
+                </font>
+
+                <br>
+
+                <font size="4">
+                    On Leave
+                </font>
+
+            </td>
+
+            <td width="25%"  align="center">
+
+                <font size="5">
+                    <b>5</b>
+                </font>
+
+                <br>
+
+                <font size="4">
+                    Open Positions
+                </font>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- EMPLOYEE DETAILS -->
+
+    <a name="employees"></a>
+
+    <table width="100%" border="1" cellpadding="10" cellspacing="0" bgcolor="white">
+
+        <tr bgcolor="#2c3e50">
+
+            <th>
+                <font color="white">Employee ID</font>
+            </th>
+
+            <th>
+                <font color="white">Employee Name</font>
+            </th>
+
+            <th>
+                <font color="white">Department</font>
+            </th>
+
+            <th>
+                <font color="white">Shift</font>
+            </th>
+
+            <th>
+                <font color="white">Status</font>
+            </th>
+
+        </tr>
+
+        <tr align="center">
+            <td>EMP101</td>
+            <td>Aarav Sharma</td>
+            <td>Frontend Development</td>
+            <td>Morning</td>
+            <td>Active</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP102</td>
+            <td>Priya Reddy</td>
+            <td>HR Operations</td>
+            <td>General</td>
+            <td>Active</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP103</td>
+            <td>Rahul Verma</td>
+            <td>Backend Development</td>
+            <td>Night</td>
+            <td>On Leave</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP104</td>
+            <td>Ananya Patel</td>
+            <td>Testing</td>
+            <td>Morning</td>
+            <td>Active</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP105</td>
+            <td>Vikram Singh</td>
+            <td>DevOps</td>
+            <td>General</td>
+            <td>Active</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP106</td>
+            <td>Meera Nair</td>
+            <td>UI/UX Design</td>
+            <td>Evening</td>
+            <td>Active</td>
+        </tr>
+
+        <tr align="center">
+            <td>EMP107</td>
+            <td>Karan Joshi</td>
+            <td>Data Analytics</td>
+            <td>Night</td>
+            <td>Inactive</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- ENROLLMENT FORM -->
+
+    <a name="enrollment"></a>
+
+    <table width="100%" bgcolor="white" cellpadding="15" border="1">
+
+        <tr bgcolor="#2c3e50">
+
+            <td colspan="2">
+
+                <font color="white" size="5">
+                    <b>Employee Enrollment Form</b>
+                </font>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td width="30%">
+                <font size="4">Employee Name :</font>
+            </td>
+
+            <td>
+                <input type="text" placeholder="Enter Employee Name" size="40">
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Employee ID :</font>
+            </td>
+
+            <td>
+                <input type="text" placeholder="Enter Employee ID" size="40">
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Domain :</font>
+            </td>
+
+            <td>
+
+                <select>
+                    <option>Frontend Development</option>
+                    <option>Backend Development</option>
+                    <option>HR Operations</option>
+                    <option>Testing</option>
+                    <option>DevOps</option>
+                    <option>UI/UX Design</option>
+                </select>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Shift :</font>
+            </td>
+
+            <td>
+
+                <input type="radio" name="shift"> Morning
+                <input type="radio" name="shift"> General
+                <input type="radio" name="shift"> Evening
+                <input type="radio" name="shift"> Night
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Joining Date :</font>
+            </td>
+
+            <td>
+                <input type="date">
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Email :</font>
+            </td>
+
+            <td>
+                <input type="email" placeholder="Enter Email Address" size="40">
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4">Phone Number :</font>
+            </td>
+
+            <td>
+                <input type="number" placeholder="Enter Phone Number">
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td colspan="2" align="center">
+
+                <input type="submit" value="Enroll Employee">
+
+                <input type="reset" value="Clear Form">
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- HR DETAILS -->
+
+    <a name="hrdetails"></a>
+
+    <table width="100%" bgcolor="white" border="1" cellpadding="12" cellspacing="0">
+
+        <tr bgcolor="#2c3e50">
+
+            <td colspan="2" align="center">
+
+                <font color="white" size="5">
+                    <b>HR Details</b>
+                </font>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td width="30%">
+                <font size="4"><b>HR Name :</b></font>
+            </td>
+
+            <td>
+                <font size="4">Anjali Rao</font>
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4"><b>Designation :</b></font>
+            </td>
+
+            <td>
+                <font size="4">HR at MOGO</font>
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4"><b>Email :</b></font>
+            </td>
+
+            <td>
+                <font size="4">anjali.rao@mogo.com</font>
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4"><b>Contact :</b></font>
+            </td>
+
+            <td>
+                <font size="4">+91 9876543210</font>
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <font size="4"><b>Office Location :</b></font>
+            </td>
+
+            <td>
+                <font size="4">Hyderabad, India</font>
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- FOOTER -->
+
+    <a name="footer"></a>
+
+    <table width="100%" bgcolor="#2c3e50" cellpadding="10">
+
+        <tr>
+
+            <td align="center">
+
+                <font color="white" size="3">
+                    © 2026 HR Management Dashboard | Designed for Employee Administration
+                </font>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
