@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 1 Frontend - MoGo - Student Registration</title>
+</head>
+<body>
+
+    <!-- 8. Semantic Layout: Header and Nav Elements -->
+    <header id="home" align = "center">
+        <h1>Welcome to the MoGo - Student Portal</h1>
+        <p>This page provides information about our available courses, the technologies you will learn, and a registration form to get you started.</p>
+        
+        <!-- Plain HTML Navigation Bar linking to sections on the same page -->
+        <nav align = "center">
+            <a href="#home">Home</a>  |
+            <a href="#timetable">Timetable</a>  | 
+            <a href="#media">Media Gallery</a>  |
+            <a href="#registration">Registration</a> |
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- 8. Semantic Layout: Section Elements -->
+        <section>
+            <h2>Courses Available In MoGo</h2>
+            <p>Please review our core curriculum tracks below:</p>
+            <ol>
+                <li>Full-Stack Web Development</li>
+                <li>Data Science and Analytics</li>
+                <li>Cybersecurity Fundamentals</li>
+                <li>Cloud Computing Architecture</li>
+            </ol>
+        </section>
+        
+        <hr>
+        
+        <section>
+            <h2>Technologies In MoGo</h2>
+            <p>Our courses To cover Technologies and languages:</p>
+            <ul>
+                <li>HTML5, CSS3, and JavaScript</li>
+                <li>Python and React</li>
+                <li>SQL and MongoDB</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Timetable Section (Targeted by the navbar anchor) -->
+       <section id="timetable">
+    <center>
+        <h2>Weekly Class Schedule</h2>
+        <p>Core Frontend Engineering Technology Track</p>
+        
+        <br>
+        <table align="center" border="1" cellpadding="10" cellspacing="0" width="800">
+            <thead>
+                <tr bgcolor="#f9f9f9">
+                    <th width="20%">Time</th>
+                    <th width="16%">Monday</th>
+                    <th width="16%">Tuesday</th>
+                    <th width="16%">Wednesday</th>
+                    <th width="16%">Thursday</th>
+                    <th width="16%">Friday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr align="center">
+                    <td><strong>09:00 AM - 11:00 AM</strong></td>
+                    <td>HTML5 Fundamentals</td>
+                    <td>JavaScript (JS) Basics</td>
+                    <td>HTML5 Fundamentals</td>
+                    <td>JavaScript (JS) Basics</td>
+                    <td>Lab / Project Work</td>
+                </tr>
+                
+                <tr>
+                    <td align="center"><strong>11:00 AM - 11:30 AM</strong></td>
+                    <td colspan="5" align="center"><em> Break </em></td>
+                </tr>
+                
+                <tr align="center">
+                    <td><strong>11:30 AM - 01:30 PM</strong></td>
+                    <td>CSS3 Advanced Architecture</td>
+                    <td>React Application Framework</td>
+                    <td>CSS3 Advanced Architecture</td>
+                    <td>React Application Framework</td>
+                    <td>Code Review &amp; Mentoring</td>
+                </tr>
+            </tbody>
+        </table>
+    </center>
+</section>
+
+        <hr>
+
+        <!-- 6 & 7. Media Gallery Section -->
+        <section id="media" align = "center">
+            <h2>Media Gallery</h2>
+            <p>Top Skills To Learn In **2026**</p>
+
+            <!-- 8. Semantic Layout: Using Article for independent, self-contained components -->
+            <article>
+                <h3>Embedded YouTube Video (iframe)</h3>
+                <!-- Replace the URL in src with your preferred YouTube video ID if needed -->
+                <<iframe width="560" height="315" src="https://www.youtube.com/embed/qz0aGYrrlhU?si=4KCxsZvscDoPAS98" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </article>
+            <br>
+            <hr>
+            <article>
+                <h3>Native HTML5 Video</h3>
+                <!-- Sample working video stream -->
+                <video width="400" controls>
+                    <source src="HTML in 5 minutes.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </article>
+            <br>
+            <hr>
+            <article>
+                <h3>Native HTML5 Audio</h3>
+                <!-- Sample working audio stream -->
+                <audio controls>
+                    <source src="Recording.mp4" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Registration Form Section (Targeted by the navbar anchor) -->
+        <section id="registration">
+    <h2>Student Registration Form</h2>
+    <form action="#" method="POST">
+        <!-- Text Input Type -->
+        <div>
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+        </div>
+        <br>
+        <div>
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <br>
+        <div>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <br>
+        <div>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="16" max="100">
+        </div>
+        <br>
+        <div>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+        <br>
+        
+        <div>
+            <button type="submit">Register Now</button>
+        </div>
+    </form>
+</section>
+    </main>
+
+    <hr>
+
+    <!--Footer-->
+    <footer align ="center">
+        <p>&copy; 2026 MoGo - Student Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

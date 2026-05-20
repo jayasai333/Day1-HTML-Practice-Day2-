@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title> Day1 Medium Task | Operational Systems &amp; Technical Insights Directory</title>
+
+    <meta name="description" content="Access the Core Unified Enterprise Portal containing onboarding registration systems, medical clinic booking grids, continuous engineering upskilling directories, technical insights, and corporate office directory mappings.">
+    <meta name="keywords" content="Enterprise Portal, Employee Onboarding, Medical Clinic Booking, Tech Course Syllabus, Web Development, DevOps Analytics, Power BI Dashboard, Enterprise Infrastructure Engineering">
+    <meta name="author" content="Tech Architecture &amp; Systems Engineering Division">
+    <meta name="robots" content="index, follow">
+
+</head>
+<body>
+     <center>
+    <header>
+        <h1>*****MID-Level*****</h1>
+        <p>Full Semantic HTML Showcase Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#resume">1. Resume</a> | 
+        <a href="#onboarding">2. Onboarding</a> | 
+        <a href="#hospital">3. Hospital Booking</a> | 
+        <a href="#courses">4. Course Directory</a> | 
+        <a href="#faq">5. FAQ Hub</a> | 
+        <a href="#blog">6. Mini Blog</a>
+    </nav>
+    </center>
+
+    <hr>
+
+    <main>
+
+        <!-- 1. RESPONSIVE RESUME PAGE -->
+       <section id="resume">
+            <header>
+                <h1>Jaya Sai Kiran Chadalavada</h1>
+                <p><strong>Software Engineer</strong></p>
+                <p>
+                    Email: <a href="jayasaikiran93@gmail.com">jayasaikiran93@gmail.com</a> | 
+                    Phone: <a href="tel:+91 9100996854">+91 9100996854</a> | 
+                    Location: Guntur, AP | 
+                    LinkedIn: <a href="#">www.linkedin.com/in/jayasaikiran9100</a>
+                </p>
+            </header>
+            
+            <hr>
+  
+            <article id="summary">
+                <h2>Professional Summary</h2>
+                <p>Driven and detail-oriented Computer Science graduate with a strong foundation in full-stack development, algorithms, and data structures.</p>
+            </article>
+
+            <hr>
+
+            <section id="experience">
+                <h2>Core Experience</h2>
+ 
+                <article>
+                    <header>
+                        <h3>FullStack Developer At MoGo Mantra</h3>
+                        <p><strong>Web Development</strong> | <em>2026 - Present</em></p>
+                    </header>
+                    <ul>
+                        <li>Frontend Development (Client-Side): Everything that a user interacts with directly. It is built using HTML (structure), CSS (styling, layout, and responsiveness), and JavaScript (interactive elements and logic).</li>
+                        <li>Backend Development (Server-Side): The behind-the-scenes engine that powers the website. It handles database management, user authentication, server configuration, and application logic using languages like Python, Java, Node.js, or PHP</li>
+                        <li>Database: Where all the application data is securely stored, updated, and retrieved, utilizing systems like SQL (PostgreSQL, MySQL) or NoSQL (MongoDB).</li>
+                    </ul>
+                </article>
+                <br>
+            <section id="education">
+                <h2>Education</h2>
+                <article>
+                    <header>
+                        <h3>Bachelor of Technology in Computer Science & Engineering</h3>
+                        <p>" KALLAM HARANADHAREDDY INSTITUTE OF TECHNOLOGY " | <em>Graduated 2025</em></p>
+                    </header>
+                    <header>
+                        <h3>Diploma  In " Mechanical Engineering "</h3>
+                        <p>" MBTS GOVT POLYTECHNIC  " | <em>Completed In 2022</em></p>
+                    </header>
+                </article>
+            </section>
+
+            <hr>
+            <section id="skills">
+                <h2>Technical Skills & Certifications</h2>
+                <ul>
+                    <li><strong>Languages:</strong> HTML,CSS,Java</li>
+                    <li><strong>Credentials:</strong> AWS Certified Solutions Architect (Professional).</li>
+                </ul>
+            </section>
+
+        </section>
+    </main>
+
+    <hr>
+
+            <section>
+                <h3>Education & Proficiencies</h3>
+                <p><strong>B.Tech Computer Science & Engineering</strong> — KHIT-Guntur</p>
+            </section>
+        </section>
+
+        <hr>
+
+        <!-- 2. EMPLOYEE ONBOARDING FORM WITH VALIDATION -->
+        <section id="onboarding" style="text-align: center;">
+    <h2>2. Employee Onboarding Form</h2>
+    
+    <form action="#" method="POST" style="display: inline-block; text-align: left; min-width: 320px;">
+        
+        <p><label for="empName">Legal Full Name *</label><br>
+        <input type="text" id="empName" name="empName" required minlength="3" maxlength="70" placeholder="jayasaikiran" style="width: 100%;"></p>
+
+        <p><label for="empEmail">Corporate Email Address *</label><br>
+        <input type="email" id="empEmail" name="empEmail" required placeholder="jsk.MoGo.com" style="width: 100%;"></p>
+
+        <p><label for="jobTitle">Assigned Job Title *</label><br>
+        <input type="text" id="jobTitle" name="jobTitle" required placeholder="Software Engineer" style="width: 100%;"></p>
+
+        <p><label for="empPhone">Contact Phone Number *</label><br>
+        <input type="tel" id="empPhone" name="empPhone" required placeholder="+1 (555) 000-0000" style="width: 100%;"></p>
+
+        <p><label for="taxId">Tax Identification Number (SSN/TIN) *</label><br>
+        <input type="text" id="taxId" name="taxId" required pattern="^\d{3}-?\d{2}-?\d{4}$" placeholder="000-00-0000" style="width: 100%;"><br>
+        <small>Format: 9 digits total (e.g., 000-00-0000)</small></p>
+
+        <p><label for="startDate">Official Hire/Start Date *</label><br>
+        <input type="date" id="startDate" name="startDate" required style="width: 100%;"></p>
+
+        <p><label for="directReports">Expected Direct Reports Count (If Applicable)</label><br>
+        <input type="number" id="directReports" name="directReports" min="0" max="150" value="0" style="width: 100%;"></p>
+
+        <p><label>
+            <input type="checkbox" name="ndaSigned" required> I explicitly confirm the signing of the non-disclosure terms *
+        </label></p>
+
+        <p style="text-align: center;">
+            <button type="submit" style="padding: 6px 16px; cursor: pointer;">**Submit Onboarding**</button>
+        </p>
+        
+    </form>
+</section>
+
+        <hr>
+
+      <section id="hospital" style="text-align: center;">
+    <h2>3. Medical Clinic Appointment </h2>
+    
+    <form action="#" method="POST" style="display: inline-block; text-align: left;">
+        
+        <table border="0" cellpadding="6" cellspacing="0" style="min-width: 340px;">
+            <tr>
+                <td>
+                    <label for="patientId">Registered Patient ID / Records Reference Number</label><br>
+                    <input type="text" id="patientId" name="patientId" placeholder="MED-98321-X" style="width: 100%; box-sizing: border-box;">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="department">Select Target Medical Department *</label><br>
+                    <select id="department" name="department" required style="width: 100%; box-sizing: border-box;">
+                        <option value="">-- Please make a choice --</option>
+                        <option value="cardiology">Cardiology and Cardiovascular Care</option>
+                        <option value="neurology">Neurology and Neurosurgery Division</option>
+                        <option value="pediatrics">Pediatric and General Medicine</option>
+                        <option value="orthopedics">Orthopedics and Joint Reconstruction</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="practitioner">Preferred Practitioner / Specialist</label><br>
+                    <select id="practitioner" name="practitioner" style="width: 100%; box-sizing: border-box;">
+                        <option value="any">First Available Designated Consultant</option>
+                        <option value="dr-smith">Dr. E. Rama Rao, MD</option>
+                        <option value="dr-vance">Dr. R. Geetha, PhD</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="appointmentSlot">Requested Session Date & Time *</label><br>
+                    <input type="datetime-local" id="appointmentSlot" name="appointmentSlot" required style="width: 100%; box-sizing: border-box;">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="clinicalNotes">Brief Symptom Overview / Medical History Context</label><br>
+                    <textarea id="clinicalNotes" name="clinicalNotes" rows="4" placeholder="Describe any relevant health updates or symptoms..." style="width: 100%; box-sizing: border-box; resize: vertical;"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center;">
+                    <button type="submit" style="cursor: pointer;">Confirm Clinic Booking</button>
+                </td>
+            </tr>
+        </table>
+        
+    </form>
+</section>
+
+        <hr>
+
+        <!-- 4. COURSE LISTING PAGE (TABLES AND LISTS) -->
+        <!-- 4. ADVANCED ENGINEERING SYLLABUS DIRECTORY -->
+<section id="courses" align = "center">
+    <!-- Updated Heading -->
+    <h2>4. List of Courses</h2>
+    <p>Review the comprehensive schedule of engineering tracks along with core software requirements:</p>
+    
+    <!-- Retaining efficient native layout attributes for table spacing and alignment -->
+    <table align="center" border="1" cellpadding="8" cellspacing="0" width="100%" style="max-width: 800px; border-collapse: collapse; text-align: left;">
+        <thead>
+            <tr>
+                <th width="15%">Track ID</th>
+                <th width="45%">Core Course Program</th>
+                <th width="20%">Domain Track</th>
+                <th width="10%">Duration</th>
+                <th width="10%">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>CC-101</strong></td>
+                <td>
+                    <strong>Full-Stack Web Development</strong><br>
+                    <small>Building responsive client interfaces and robust server architectures using modern JavaScript frameworks, databases, and APIs.</small>
+                </td>
+                <td>Web Development</td>
+                <td>12 Weeks</td>
+                <td>Open</td>
+            </tr>
+            <tr>
+                <td><strong>CC-102</strong></td>
+                <td>
+                    <strong>DevOps &amp; Infrastructure Engineering</strong><br>
+                    <small>Mastering continuous integration, containerized deployments, cloud architecture, and automated pipeline configuration.</small>
+                </td>
+                <td>DevOps</td>
+                <td>10 Weeks</td>
+                <td>Open</td>
+            </tr>
+            <tr>
+                <td><strong>CC-103</strong></td>
+                <td>
+                    <strong>Automated &amp; Manual Software Testing</strong><br>
+                    <small>Implementing unit tests, integration testing matrices, bug tracking, and end-to-end quality assurance validation suites.</small>
+                </td>
+                <td>Testing</td>
+                <td>8 Weeks</td>
+                <td>Waitlisted</td>
+            </tr>
+            <tr>
+                <td><strong>CC-104</strong></td>
+                <td>
+                    <strong>Power BI Data Analytics &amp; Visualization</strong><br>
+                    <small>Transforming raw enterprise data metrics into interactive dashboards, modeling complex data layers, and extracting business intelligence insights.</small>
+                </td>
+                <td>Power BI</td>
+                <td>6 Weeks</td>
+                <td>Open</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Mandatory Technology Skill Stack Matrix</h3>
+    <p>Every applicant track assumes fluent runtime familiarity in the following technical buckets:</p>
+</section>
+
+<hr>
+
+<!-- 5. FAQ SECTION USING DETAILS AND SUMMARY -->
+<section id="faq">
+    <h2>5. FAQ Section</h2>
+    <p>Click on any of the sections below to open and view the solutions.</p>
+
+    <!-- FAQ Item 1 -->
+    <details>
+        <summary>
+            How can internal single-page router anchors handle scroll parameters?
+        </summary>
+        <p>
+            HTML utilizes basic target tags referencing element IDs. Browsers handle positioning logic natively, shifting elements smoothly when anchor parameters align with active layouts.
+        </p>
+    </details>
+
+    <!-- FAQ Item 2 -->
+    <details>
+        <summary>
+            What occurs if an onboarded data entry breaks pattern validations?
+        </summary>
+        <p>
+            The native UI framework stops form submissions automatically. This intercepts invalid server postbacks by showing tooltips when regex structures do not match the expected patterns.
+        </p>
+    </details>
+
+    <!-- FAQ Item 3 -->
+    <details>
+        <summary>
+            Are medical records safe over basic form submission parameters?
+        </summary>
+        <p>
+            All platform inputs must travel through TLS encrypted connection layers (HTTPS). This secures confidential information against injection and interception while in transit.
+        </p>
+    </details>
+</section>
+
+        <hr>
+
+        <!-- 6. MINI BLOG PAGE (ARTICLE & ASIDE) -->
+        <section id="blog">
+            <header>
+                <h2>6. Technical Insights Dashboard</h2>
+                <h1>Architecting Scalable Enterprise Systems: From Onboarding to Live Operations</h1>
+                <p><small>Published May 18, 2026 by Tech Architecture Division</small></p>
+            </header>
+
+            <hr>
+
+            <!-- Main Content Component -->
+            <article>
+                
+                <h3>Introduction: The Integrated Enterprise Ecosystem</h3>
+                <p>Modern enterprise applications cannot exist in isolated data silos. A truly robust corporate infrastructure demands seamless interplay between internal human resource frameworks, live customer transactional layers, and ongoing professional development tracks. This technical reference breaks down how we scale these core operational blocks natively.</p>
+
+                <hr>
+
+                <h3>Phase 1: Securing and Standardizing Employee Onboarding Data</h3>
+                <p>Every system interaction begins with identity. When a new hire inputs their legal profile information, tax registrations, and role allocations into a secure, pattern-validated entry module, the ecosystem instantly triggers background automated provisioning layers.</p>
+
+                <!-- Small Inline Onboarding / Identity Image Placeholder -->
+                <p>
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=300&q=80" 
+                         alt="Form validation abstract icon" 
+                         title="Data Validation Step" 
+                         width="150" 
+                         height="100" 
+                         style="display: block; margin: 0.5em 0;">
+                </p>
+
+                <p>The engineering focus here centers entirely on strict structural compliance. By executing native pattern validations directly on input submission blocks, we block broken payloads at the network edge. This data integrity strategy keeps malformed records out of critical downstream payroll and access control engines.</p>
+
+                <hr>
+
+                <h3>Phase 2: High-Availability and Trust in Real-Time Scheduling Systems</h3>
+                <p>Moving from internal employee management to real-time client transactions—such as a medical clinic booking grid—changes our scalability requirements. Live scheduling architectures shift the priority toward preventing race conditions (like double-booking an appointment slot) and ensuring total data privacy.</p>
+
+                <!-- Small Inline Transaction / Security Image Placeholder -->
+                <p>
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=300&q=80" 
+                         alt="Database records validation abstract icon" 
+                         title="Secure Concurrency Sync" 
+                         width="150" 
+                         height="100" 
+                         style="display: block; margin: 0.5em 0;">
+                </p>
+
+                <p>When an active user submits details to a specific target department or practitioner, the system routes the request through a secure connection layer. Because clinical medical summaries contain sensitive metrics, data tables must be isolated behind cryptographic transport protocols while utilizing database locks to preserve live system status options.</p>
+
+                <hr>
+
+                <h3>Phase 3: Continuous Upskilling via Standardized Engineering </h3>
+                <p>The final pillar of a growing enterprise platform is technical upskilling. As technologies shift toward distributed systems, automated quality assurance testing, and business intelligence suites (like Power BI matrices), engineers must have immediate access to current learning tracks.</p>
+
+                <!-- Small Inline Dashboard / Analytics Image Placeholder -->
+                <p>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=300&q=80" 
+                         alt="Data analytics metrics abstract icon" 
+                         title="Syllabus Core Directory Matrix" 
+                         width="150" 
+                         height="100" 
+                         style="display: block; margin: 0.5em 0;">
+                </p>
+
+                <p>By framing course schedules inside clean, descriptive database tables that pair tracking keys directly with technology dependencies, we map clear growth paths. This makes it simple to track tool prerequisites, check current enrollment availability statuses, and keep development teams aligned with modern cloud architectures.</p>
+
+                <footer>
+                    <p><strong>Key Takeaway:</strong> Whether processing a tax ID or managing transactional databases, engineering success relies on clean structural separation, early data validation, and clear descriptive presentation layouts.</p>
+                    <p><small>Tags: Systems Architecture, Database Design, Enterprise Infrastructure</small></p>
+                </footer>
+
+            </article>
+
+            <hr>
+
+            <!-- Sidebar Auxiliary Component -->
+            <aside>
+                <h3>Related Case Studies</h3>
+                <ul>
+                    <li><a href="#">Building Zero-Trust Onboarding Checkpoints</a></li>
+                    <li><a href="#">Optimizing SQL Row Locks for Real-Time Booking Systems</a></li>
+                    <li><a href="#">Automating Data Dashboard Models in Power BI Platforms</a></li>
+                </ul>
+                
+                <hr>
+                
+                <h4>Author Meta</h4>
+                <p>The Core Systems Team produces deep-dive technical insights focused on building scalable relational databases, enterprise security protocols, and clean web application architectures.</p>
+            </aside>
+        </section>
+        <section id="location-map">
+    <h2>Our Location</h2>
+    <p>Find us using the interactive map interface below:</p>
+
+    <!-- Google Maps Embedded iframe -->
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.6201389748623!2d80.4243615!3d16.2651167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a753630fdfdcb%3A0x6b876fc15c589b2!2sGuntur%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1716000000000!3m2!1sen!2sin" 
+        width="100%" 
+        height="450" 
+        style="border: 0; max-width: 800px; display: block;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Enterprise. All  verified.</p>
+    </footer>
+
+</body>
+</html>
